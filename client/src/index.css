@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.interpolate {
+  interpolate-size: allow-keywords;
+}
